@@ -27,7 +27,7 @@ Errors & fixes:
 - Total too low: text amounts ("12", "$12") are ignored by SUMIFS. Fix: convert to numbers (Data > Text to Columns).
 - #SPILL!: output blocked. Fix: clear cells below/right of D2.
 - Missing rows/#VALUE!: rows past 1000 are not counted; A/B ranges must match in size. Fix: extend both (A2:A5000, B2:B5000).
-- "Food " (trailing space) is its own category; all-blank A gives #CALC!. Fix: trim names; wrap in IFERROR(...,"No data").`;
+- "Food " (trailing space) is its own category; all-blank A gives #CALC!. Fix: trim names; wrap in IFERROR(...,"No data"). * or ? in names act as wildcards - rename them.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 const outPath = join(outDir, "entry.txt");
